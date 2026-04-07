@@ -1,0 +1,1110 @@
+[
+  {
+    "id": "prod-00-00-d576be46",
+    "slug": "premium-medjool-dates",
+    "nameAr": "تمر مجدول فاخر",
+    "nameEn": "Premium Medjool Dates",
+    "descriptionAr": "منتج تمر مجدول فاخر أصيل من الشارقة، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Premium Medjool Dates from Sharjah, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 417.88,
+    "oldPrice": 582.1,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-007",
+    "vendorName": "Emirati Chef",
+    "image": "https://images.unsplash.com/photo-1596560548464-f010549b84d7?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1596560548464-f010549b84d7?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1596560548464-f010549b84d7?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 4.9,
+    "reviewCount": 322,
+    "badges": [],
+    "emirateOrigin": "Sharjah",
+    "inventoryCount": 0,
+    "stockStatus": "out-of-stock",
+    "sku": "BS-DAT-000",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "الشارقة",
+        "valueEn": "Sharjah"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "الشيف الإماراتي",
+        "valueEn": "Emirati Chef"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": true,
+    "isReadyToShip": false,
+    "isVerifiedSeller": false,
+    "fallbackImage": "https://images.unsplash.com/photo-1596560548464-f010549b84d7?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-01-669b1800",
+    "slug": "luqaimat-sweets",
+    "nameAr": "حلوى لقيمات",
+    "nameEn": "Luqaimat Sweets",
+    "descriptionAr": "منتج حلوى لقيمات أصيل من الشارقة، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Luqaimat Sweets from Sharjah, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 533.32,
+    "oldPrice": 620.58,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-010",
+    "vendorName": "Pride Gifts",
+    "image": "https://images.unsplash.com/photo-1590005354167-6da97870c91d?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590005354167-6da97870c91d?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590005354167-6da97870c91d?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 4.5,
+    "reviewCount": 301,
+    "badges": [
+      "Handmade"
+    ],
+    "emirateOrigin": "Sharjah",
+    "inventoryCount": 0,
+    "stockStatus": "out-of-stock",
+    "sku": "BS-DAT-001",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "الشارقة",
+        "valueEn": "Sharjah"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "هدايا الفخر",
+        "valueEn": "Pride Gifts"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": false,
+    "isReadyToShip": false,
+    "isVerifiedSeller": false,
+    "fallbackImage": "https://images.unsplash.com/photo-1590005354167-6da97870c91d?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-02-bf365b78",
+    "slug": "knafeh-with-cheese",
+    "nameAr": "كنافة بالجبن",
+    "nameEn": "Knafeh with Cheese",
+    "descriptionAr": "منتج كنافة بالجبن أصيل من أم القيوين، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Knafeh with Cheese from Umm Al Quwain, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 577.49,
+    "oldPrice": null,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-001",
+    "vendorName": "Emirates Oud House",
+    "image": "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 3.5,
+    "reviewCount": 179,
+    "badges": [
+      "New"
+    ],
+    "emirateOrigin": "Umm Al Quwain",
+    "inventoryCount": 64,
+    "stockStatus": "low-stock",
+    "sku": "BS-DAT-002",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "أم القيوين",
+        "valueEn": "Umm Al Quwain"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "دار العطور الإماراتية",
+        "valueEn": "Emirates Oud House"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": true,
+    "isReadyToShip": false,
+    "isVerifiedSeller": true,
+    "fallbackImage": "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-03-1a97731f",
+    "slug": "traditional-basbousa",
+    "nameAr": "بسبوسة تقليدية",
+    "nameEn": "Traditional Basbousa",
+    "descriptionAr": "منتج بسبوسة تقليدية أصيل من رأس الخيمة، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Traditional Basbousa from Ras Al Khaimah, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 289.4,
+    "oldPrice": null,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-008",
+    "vendorName": "Gulf Fine Arts",
+    "image": "https://images.unsplash.com/photo-1590004845575-cc18b13d1d0a?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590004845575-cc18b13d1d0a?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590004845575-cc18b13d1d0a?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 4.3,
+    "reviewCount": 199,
+    "badges": [],
+    "emirateOrigin": "Ras Al Khaimah",
+    "inventoryCount": 77,
+    "stockStatus": "in-stock",
+    "sku": "BS-DAT-003",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "رأس الخيمة",
+        "valueEn": "Ras Al Khaimah"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "فنون الخليج",
+        "valueEn": "Gulf Fine Arts"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": true,
+    "isReadyToShip": true,
+    "isVerifiedSeller": true,
+    "fallbackImage": "https://images.unsplash.com/photo-1590004845575-cc18b13d1d0a?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-04-f41ecb1c",
+    "slug": "date-syrup-halwa",
+    "nameAr": "حلوى الدبس",
+    "nameEn": "Date Syrup Halwa",
+    "descriptionAr": "منتج حلوى الدبس أصيل من دبي، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Date Syrup Halwa from Dubai, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 784.5,
+    "oldPrice": 944.92,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-002",
+    "vendorName": "Golden Palm Farm",
+    "image": "https://images.unsplash.com/photo-1590005024878-d461475d9052?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590005024878-d461475d9052?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590005024878-d461475d9052?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 4.4,
+    "reviewCount": 172,
+    "badges": [
+      "New"
+    ],
+    "emirateOrigin": "Dubai",
+    "inventoryCount": 20,
+    "stockStatus": "low-stock",
+    "sku": "BS-DAT-004",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "دبي",
+        "valueEn": "Dubai"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "مزرعة النخيل الذهبية",
+        "valueEn": "Golden Palm Farm"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": false,
+    "isReadyToShip": false,
+    "isVerifiedSeller": false,
+    "fallbackImage": "https://images.unsplash.com/photo-1590005024878-d461475d9052?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-05-bd93ff45",
+    "slug": "stuffed-dates-with-nuts",
+    "nameAr": "تمر بالمكسرات",
+    "nameEn": "Stuffed Dates with Nuts",
+    "descriptionAr": "منتج تمر بالمكسرات أصيل من الفجيرة، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Stuffed Dates with Nuts from Fujairah, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 776.8,
+    "oldPrice": null,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-004",
+    "vendorName": "House of Hospitality",
+    "image": "https://images.unsplash.com/photo-1590005176489-d267a4ac7d03?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590005176489-d267a4ac7d03?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590005176489-d267a4ac7d03?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 4.3,
+    "reviewCount": 223,
+    "badges": [],
+    "emirateOrigin": "Fujairah",
+    "inventoryCount": 86,
+    "stockStatus": "in-stock",
+    "sku": "BS-DAT-005",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "الفجيرة",
+        "valueEn": "Fujairah"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "بيت الضيافة",
+        "valueEn": "House of Hospitality"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": false,
+    "isReadyToShip": true,
+    "isVerifiedSeller": false,
+    "fallbackImage": "https://images.unsplash.com/photo-1590005176489-d267a4ac7d03?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-06-74f862f1",
+    "slug": "emirati-rice-pudding",
+    "nameAr": "عيش السريع",
+    "nameEn": "Emirati Rice Pudding",
+    "descriptionAr": "منتج عيش السريع أصيل من الشارقة، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Emirati Rice Pudding from Sharjah, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 232.16,
+    "oldPrice": 325.02,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-009",
+    "vendorName": "Abayas Al Noor",
+    "image": "https://images.unsplash.com/photo-1590005273394-06122a768f5c?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590005273394-06122a768f5c?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590005273394-06122a768f5c?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 4.1,
+    "reviewCount": 35,
+    "badges": [
+      "Premium"
+    ],
+    "emirateOrigin": "Sharjah",
+    "inventoryCount": 92,
+    "stockStatus": "in-stock",
+    "sku": "BS-DAT-006",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "الشارقة",
+        "valueEn": "Sharjah"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "عبايات النور",
+        "valueEn": "Abayas Al Noor"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": true,
+    "isReadyToShip": true,
+    "isVerifiedSeller": true,
+    "fallbackImage": "https://images.unsplash.com/photo-1590005273394-06122a768f5c?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-07-f7bd4459",
+    "slug": "sweet-harees",
+    "nameAr": "هريس حلو",
+    "nameEn": "Sweet Harees",
+    "descriptionAr": "منتج هريس حلو أصيل من عجمان، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Sweet Harees from Ajman, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 834.3,
+    "oldPrice": null,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-003",
+    "vendorName": "Gulf Artisans",
+    "image": "https://images.unsplash.com/photo-1590004845575-cc18b13d1d0a?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590004845575-cc18b13d1d0a?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590004845575-cc18b13d1d0a?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 4.7,
+    "reviewCount": 158,
+    "badges": [],
+    "emirateOrigin": "Ajman",
+    "inventoryCount": 180,
+    "stockStatus": "in-stock",
+    "sku": "BS-DAT-007",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "عجمان",
+        "valueEn": "Ajman"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "حرفيات الخليج",
+        "valueEn": "Gulf Artisans"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": true,
+    "isReadyToShip": true,
+    "isVerifiedSeller": false,
+    "fallbackImage": "https://images.unsplash.com/photo-1590004845575-cc18b13d1d0a?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-08-468fe483",
+    "slug": "premium-sukkari-dates",
+    "nameAr": "تمر سكري فاخر",
+    "nameEn": "Premium Sukkari Dates",
+    "descriptionAr": "منتج تمر سكري فاخر أصيل من دبي، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Premium Sukkari Dates from Dubai, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 265.73,
+    "oldPrice": 337.65,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-006",
+    "vendorName": "UAE Heritage Co",
+    "image": "https://images.unsplash.com/photo-1590005354167-6da97870c91d?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590005354167-6da97870c91d?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590005354167-6da97870c91d?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 4.4,
+    "reviewCount": 109,
+    "badges": [],
+    "emirateOrigin": "Dubai",
+    "inventoryCount": 59,
+    "stockStatus": "in-stock",
+    "sku": "BS-DAT-008",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "دبي",
+        "valueEn": "Dubai"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "تراث الإمارات",
+        "valueEn": "UAE Heritage Co"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": false,
+    "isReadyToShip": true,
+    "isVerifiedSeller": true,
+    "fallbackImage": "https://images.unsplash.com/photo-1590005354167-6da97870c91d?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-09-bbcf06cb",
+    "slug": "date-confection",
+    "nameAr": "حلوى الثمر",
+    "nameEn": "Date Confection",
+    "descriptionAr": "منتج حلوى الثمر أصيل من الفجيرة، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Date Confection from Fujairah, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 390.15,
+    "oldPrice": 430.72,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-006",
+    "vendorName": "UAE Heritage Co",
+    "image": "https://images.unsplash.com/photo-1590005273394-06122a768f5c?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590005273394-06122a768f5c?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590005273394-06122a768f5c?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 3.7,
+    "reviewCount": 1,
+    "badges": [
+      "New"
+    ],
+    "emirateOrigin": "Fujairah",
+    "inventoryCount": 0,
+    "stockStatus": "out-of-stock",
+    "sku": "BS-DAT-009",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "الفجيرة",
+        "valueEn": "Fujairah"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "تراث الإمارات",
+        "valueEn": "UAE Heritage Co"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": true,
+    "isReadyToShip": false,
+    "isVerifiedSeller": true,
+    "fallbackImage": "https://images.unsplash.com/photo-1590005273394-06122a768f5c?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-10-ac57bd9d",
+    "slug": "raisin-stuffed-dates",
+    "nameAr": "مضغوط بالزبيب",
+    "nameEn": "Raisin Stuffed Dates",
+    "descriptionAr": "منتج مضغوط بالزبيب أصيل من عجمان، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Raisin Stuffed Dates from Ajman, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 202.48,
+    "oldPrice": 223.33,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-008",
+    "vendorName": "Gulf Fine Arts",
+    "image": "https://images.unsplash.com/photo-1590004845575-cc18b13d1d0a?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590004845575-cc18b13d1d0a?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590004845575-cc18b13d1d0a?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 3.6,
+    "reviewCount": 329,
+    "badges": [
+      "Premium"
+    ],
+    "emirateOrigin": "Ajman",
+    "inventoryCount": 163,
+    "stockStatus": "low-stock",
+    "sku": "BS-DAT-010",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "عجمان",
+        "valueEn": "Ajman"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "فنون الخليج",
+        "valueEn": "Gulf Fine Arts"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": false,
+    "isReadyToShip": false,
+    "isVerifiedSeller": true,
+    "fallbackImage": "https://images.unsplash.com/photo-1590004845575-cc18b13d1d0a?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-11-142802ed",
+    "slug": "honey-luqaimat",
+    "nameAr": "لقيمات بالعسل",
+    "nameEn": "Honey Luqaimat",
+    "descriptionAr": "منتج لقيمات بالعسل أصيل من عجمان، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Honey Luqaimat from Ajman, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 301.47,
+    "oldPrice": 364.52,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-008",
+    "vendorName": "Gulf Fine Arts",
+    "image": "https://images.unsplash.com/photo-1590005176489-d267a4ac7d03?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590005176489-d267a4ac7d03?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590005176489-d267a4ac7d03?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 3.8,
+    "reviewCount": 314,
+    "badges": [
+      "Limited"
+    ],
+    "emirateOrigin": "Ajman",
+    "inventoryCount": 167,
+    "stockStatus": "in-stock",
+    "sku": "BS-DAT-011",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "عجمان",
+        "valueEn": "Ajman"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "فنون الخليج",
+        "valueEn": "Gulf Fine Arts"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": true,
+    "isReadyToShip": true,
+    "isVerifiedSeller": false,
+    "fallbackImage": "https://images.unsplash.com/photo-1590005176489-d267a4ac7d03?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-12-126a23e9",
+    "slug": "khlas-premium-dates",
+    "nameAr": "تمر خلاص",
+    "nameEn": "Khlas Premium Dates",
+    "descriptionAr": "منتج تمر خلاص أصيل من أبوظبي، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Khlas Premium Dates from Abu Dhabi, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 788.17,
+    "oldPrice": 1041.53,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-008",
+    "vendorName": "Gulf Fine Arts",
+    "image": "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 4.6,
+    "reviewCount": 116,
+    "badges": [
+      "Bestseller"
+    ],
+    "emirateOrigin": "Abu Dhabi",
+    "inventoryCount": 0,
+    "stockStatus": "out-of-stock",
+    "sku": "BS-DAT-012",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "أبوظبي",
+        "valueEn": "Abu Dhabi"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "فنون الخليج",
+        "valueEn": "Gulf Fine Arts"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": true,
+    "isReadyToShip": false,
+    "isVerifiedSeller": false,
+    "fallbackImage": "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-13-bbc10143",
+    "slug": "eid-cookies",
+    "nameAr": "كعك العيد",
+    "nameEn": "Eid Cookies",
+    "descriptionAr": "منتج كعك العيد أصيل من الشارقة، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Eid Cookies from Sharjah, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 472.82,
+    "oldPrice": null,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-010",
+    "vendorName": "Pride Gifts",
+    "image": "https://images.unsplash.com/photo-1590004845575-cc18b13d1d0a?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590004845575-cc18b13d1d0a?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590004845575-cc18b13d1d0a?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 4.4,
+    "reviewCount": 257,
+    "badges": [
+      "Organic"
+    ],
+    "emirateOrigin": "Sharjah",
+    "inventoryCount": 66,
+    "stockStatus": "in-stock",
+    "sku": "BS-DAT-013",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "الشارقة",
+        "valueEn": "Sharjah"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "هدايا الفخر",
+        "valueEn": "Pride Gifts"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": false,
+    "isReadyToShip": true,
+    "isVerifiedSeller": true,
+    "fallbackImage": "https://images.unsplash.com/photo-1590004845575-cc18b13d1d0a?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-14-3675ad87",
+    "slug": "date-walnut-candy",
+    "nameAr": "حلوى بالتمر والجوز",
+    "nameEn": "Date Walnut Candy",
+    "descriptionAr": "منتج حلوى بالتمر والجوز أصيل من عجمان، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Date Walnut Candy from Ajman, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 436.36,
+    "oldPrice": 519.01,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-004",
+    "vendorName": "House of Hospitality",
+    "image": "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 4.8,
+    "reviewCount": 185,
+    "badges": [
+      "Limited"
+    ],
+    "emirateOrigin": "Ajman",
+    "inventoryCount": 0,
+    "stockStatus": "out-of-stock",
+    "sku": "BS-DAT-014",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "عجمان",
+        "valueEn": "Ajman"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "بيت الضيافة",
+        "valueEn": "House of Hospitality"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": true,
+    "isReadyToShip": false,
+    "isVerifiedSeller": true,
+    "fallbackImage": "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-15-1f8d4b8d",
+    "slug": "amber-dates",
+    "nameAr": "تمر أمبر",
+    "nameEn": "Amber Dates",
+    "descriptionAr": "منتج تمر أمبر أصيل من الفجيرة، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Amber Dates from Fujairah, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 257.17,
+    "oldPrice": null,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-010",
+    "vendorName": "Pride Gifts",
+    "image": "https://images.unsplash.com/photo-1590005024878-d461475d9052?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590005024878-d461475d9052?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590005024878-d461475d9052?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 4.1,
+    "reviewCount": 232,
+    "badges": [
+      "Limited"
+    ],
+    "emirateOrigin": "Fujairah",
+    "inventoryCount": 146,
+    "stockStatus": "low-stock",
+    "sku": "BS-DAT-015",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "الفجيرة",
+        "valueEn": "Fujairah"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "هدايا الفخر",
+        "valueEn": "Pride Gifts"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": false,
+    "isReadyToShip": false,
+    "isVerifiedSeller": true,
+    "fallbackImage": "https://images.unsplash.com/photo-1590005024878-d461475d9052?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-16-0d6029a3",
+    "slug": "mixed-date-platter",
+    "nameAr": "طبق تمر مشكل",
+    "nameEn": "Mixed Date Platter",
+    "descriptionAr": "منتج طبق تمر مشكل أصيل من الشارقة، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Mixed Date Platter from Sharjah, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 113.85,
+    "oldPrice": 148.56,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-008",
+    "vendorName": "Gulf Fine Arts",
+    "image": "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 4.5,
+    "reviewCount": 293,
+    "badges": [
+      "New"
+    ],
+    "emirateOrigin": "Sharjah",
+    "inventoryCount": 0,
+    "stockStatus": "out-of-stock",
+    "sku": "BS-DAT-016",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "الشارقة",
+        "valueEn": "Sharjah"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "فنون الخليج",
+        "valueEn": "Gulf Fine Arts"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": false,
+    "isReadyToShip": false,
+    "isVerifiedSeller": false,
+    "fallbackImage": "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-17-b153776d",
+    "slug": "sugar-palm-sweets",
+    "nameAr": "بلح السكر",
+    "nameEn": "Sugar Palm Sweets",
+    "descriptionAr": "منتج بلح السكر أصيل من الفجيرة، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Sugar Palm Sweets from Fujairah, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 336.54,
+    "oldPrice": null,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-004",
+    "vendorName": "House of Hospitality",
+    "image": "https://images.unsplash.com/photo-1590005273394-06122a768f5c?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590005273394-06122a768f5c?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590005273394-06122a768f5c?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 4.3,
+    "reviewCount": 220,
+    "badges": [
+      "Sale"
+    ],
+    "emirateOrigin": "Fujairah",
+    "inventoryCount": 142,
+    "stockStatus": "in-stock",
+    "sku": "BS-DAT-017",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "الفجيرة",
+        "valueEn": "Fujairah"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "بيت الضيافة",
+        "valueEn": "House of Hospitality"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": true,
+    "isReadyToShip": true,
+    "isVerifiedSeller": true,
+    "fallbackImage": "https://images.unsplash.com/photo-1590005273394-06122a768f5c?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-18-27190ef9",
+    "slug": "molokhia-sweet",
+    "nameAr": "حلوى الملوخية",
+    "nameEn": "Molokhia Sweet",
+    "descriptionAr": "منتج حلوى الملوخية أصيل من دبي، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Molokhia Sweet from Dubai, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 391.95,
+    "oldPrice": null,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-005",
+    "vendorName": "Asala Jewelry",
+    "image": "https://images.unsplash.com/photo-1590005024878-d461475d9052?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590005024878-d461475d9052?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590005024878-d461475d9052?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 3.9,
+    "reviewCount": 212,
+    "badges": [],
+    "emirateOrigin": "Dubai",
+    "inventoryCount": 0,
+    "stockStatus": "out-of-stock",
+    "sku": "BS-DAT-018",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "دبي",
+        "valueEn": "Dubai"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "مجوهرات الأصالة",
+        "valueEn": "Asala Jewelry"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": false,
+    "isReadyToShip": false,
+    "isVerifiedSeller": true,
+    "fallbackImage": "https://images.unsplash.com/photo-1590005024878-d461475d9052?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "prod-00-19-2c101d7a",
+    "slug": "asida-with-dates",
+    "nameAr": "عصيدة بالتمر",
+    "nameEn": "Asida with Dates",
+    "descriptionAr": "منتج عصيدة بالتمر أصيل من دبي، مصنوع بعناية فائقة ويعكس الموروث الإماراتي الأصيل.",
+    "descriptionEn": "Authentic Asida with Dates from Dubai, crafted with exceptional care reflecting the genuine Emirati heritage.",
+    "price": 416.9,
+    "oldPrice": 470.69,
+    "category": "dates-sweets",
+    "subcategory": "dates-sweets",
+    "sellerId": "seller-010",
+    "vendorName": "Pride Gifts",
+    "image": "https://images.unsplash.com/photo-1590005176489-d267a4ac7d03?auto=format&fit=crop&q=80&w=800",
+    "thumbnail": "https://images.unsplash.com/photo-1590005176489-d267a4ac7d03?auto=format&fit=crop&q=80&w=200",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590005176489-d267a4ac7d03?auto=format&fit=crop&q=80&w=800"
+    ],
+    "reviews": [],
+    "rating": 4.8,
+    "reviewCount": 210,
+    "badges": [
+      "Premium"
+    ],
+    "emirateOrigin": "Dubai",
+    "inventoryCount": 5,
+    "stockStatus": "in-stock",
+    "sku": "BS-DAT-019",
+    "tags": [
+      "dates & sweets",
+      "emirati",
+      "authentic"
+    ],
+    "attributes": [
+      {
+        "labelAr": "المنشأ",
+        "labelEn": "Origin",
+        "valueAr": "دبي",
+        "valueEn": "Dubai"
+      },
+      {
+        "labelAr": "البائع",
+        "labelEn": "Seller",
+        "valueAr": "هدايا الفخر",
+        "valueEn": "Pride Gifts"
+      }
+    ],
+    "shippingEstimateAr": "يصل خلال 2-5 أيام عمل",
+    "shippingEstimateEn": "Arrives in 2-5 business days",
+    "returnPolicyAr": "إرجاع مجاني خلال 14 يوم",
+    "returnPolicyEn": "Free returns within 14 days",
+    "isHandmade": false,
+    "isReadyToShip": true,
+    "isVerifiedSeller": true,
+    "fallbackImage": "https://images.unsplash.com/photo-1590005176489-d267a4ac7d03?auto=format&fit=crop&q=80&w=800"
+  }
+]

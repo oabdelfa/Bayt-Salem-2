@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-green: #0A3D2E;
+  --color-brand-cream: #F5EFE6;
+  --color-brand-sand: #E8D5C4;
+  --color-brand-gold: #C5A059;
+  --color-brand-charcoal: #2C2C2C;
+  --color-brand-black: #1A1A1A;
+  --color-uae-red: #FF0000;
+  --color-uae-green: #00732F;
+  
+  --font-amiri: "Amiri", serif;
+  --font-inter: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-cream/20 text-brand-black font-inter;
+  }
+  
+  [lang="ar"] {
+    @apply font-amiri;
+    direction: rtl;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@400;500;600;700&display=swap');
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.geometric-pattern {
+  background-image: radial-gradient(#C5A059 0.5px, transparent 0.5px);
+  background-size: 20px 20px;
+}
+

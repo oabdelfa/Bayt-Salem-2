@@ -1,0 +1,90 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Assumed Data Model
+    // ===============================================================
+    //
+    // Collection: products
+    // Fields: id, nameAr, nameEn, price, category, sellerId, etc.
+    //
+    // Collection: sellers
+    // Fields: id, nameAr, nameEn, rating, etc.
+    //
+    // Collection: users
+    // Fields: id, full_name, email, role, auth_provider, etc.
+    //
+    // ===============================================================
+
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isAuthenticated() &&
+        (get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin' ||
+          (request.auth.token.email == "omar.h.fawzy@gmail.com" && request.auth.token.email_verified == true));
+    }
+
+    // Domain Validators
+    function isValidProduct(data) {
+      return data.keys().hasAll(['id', 'nameAr', 'nameEn', 'price', 'category', 'sellerId']) &&
+             data.id is string && data.id.size() < 100 &&
+             data.nameAr is string && data.nameAr.size() > 0 && data.nameAr.size() < 200 &&
+             data.nameEn is string && data.nameEn.size() > 0 && data.nameEn.size() < 200 &&
+             data.price is number && data.price >= 0 &&
+             data.category is string && data.category.size() < 100 &&
+             data.sellerId is string && data.sellerId.size() < 100 &&
+             (!('descriptionAr' in data) || (data.descriptionAr is string && data.descriptionAr.size() < 5000)) &&
+             (!('descriptionEn' in data) || (data.descriptionEn is string && data.descriptionEn.size() < 5000)) &&
+             (!('image' in data) || (data.image is string && data.image.size() < 1000)) &&
+             (!('vendorName' in data) || (data.vendorName is string && data.vendorName.size() < 200));
+    }
+
+    function isValidSeller(data) {
+      return data.keys().hasAll(['id', 'nameAr', 'nameEn']) &&
+             data.id is string && data.id.size() < 100 &&
+             data.nameAr is string && data.nameAr.size() > 0 && data.nameAr.size() < 200 &&
+             data.nameEn is string && data.nameEn.size() > 0 && data.nameEn.size() < 200 &&
+             (!('emirate' in data) || (data.emirate is string && data.emirate.size() < 100));
+    }
+
+    function isValidUser(data) {
+      return data.keys().hasAll(['id', 'email', 'role']) &&
+             data.id is string && data.id.size() < 100 &&
+             data.email is string && data.email.size() < 200 && data.email.matches("^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$") &&
+             data.role in ['admin', 'user'] &&
+             (!('full_name' in data) || (data.full_name is string && data.full_name.size() < 200));
+    }
+
+    // Products: Publicly readable, admin only writable
+    match /products/{productId} {
+      allow read: if true;
+      allow create, update: if isAdmin() && isValidProduct(request.resource.data);
+      allow delete: if isAdmin();
+    }
+
+    // Sellers: Publicly readable, admin only writable
+    match /sellers/{sellerId} {
+      allow read: if true;
+      allow create, update: if isAdmin() && isValidSeller(request.resource.data);
+      allow delete: if isAdmin();
+    }
+
+    // Users: Owner only read/write, admin can read all
+    match /users/{userId} {
+      allow read: if isOwner(userId) || isAdmin();
+      allow create: if isAuthenticated() && isValidUser(request.resource.data) && 
+                    ((isOwner(userId) && request.resource.data.role == 'user') || isAdmin());
+      allow update: if isAuthenticated() && isValidUser(request.resource.data) && 
+                    ((isOwner(userId) && request.resource.data.role == resource.data.role) || isAdmin());
+      allow delete: if isAdmin();
+    }
+  }
+}
